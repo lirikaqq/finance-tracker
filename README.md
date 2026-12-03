@@ -65,3 +65,13 @@ Transactions are stored in a local SQLite database. The database file is exclude
 ## Author
 
 Created by [lirikaqq](https://github.com/lirikaqq).
+
+## Screenshots
+
+### Main Dashboard
+
+![Finance Tracker Dashboard](screenshot1.png)
+
+### Financial Charts and Analytics
+
+![Finance Tracker Charts](screenshot2.png)
